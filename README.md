@@ -20,18 +20,16 @@
   <strong>Enterprise RBAC</strong>
 </p>
 
-<br />
+</div>
 
-<video src="./churnguard_promo.mp4" controls autoplay muted loop playsinline width="100%"></video>
+https://github.com/user-attachments/assets/c57f2830-a88c-4dfb-a148-3aa4d1585f05
 
-<p>
+<div align="center">
   <sub>
-    Full HD Promo Videos (with audio):
+    Full HD Promo Videos:
     <a href="./churnguard_promo.mp4">Desktop 16:9 (1080p)</a> &nbsp;·&nbsp;
     <a href="./churnguard_promo_mobile.mp4">Mobile 9:16 (1080×1920)</a>
   </sub>
-</p>
-
 </div>
 
 ---
